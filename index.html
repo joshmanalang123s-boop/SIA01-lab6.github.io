@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Curriculum Vitae of Josh Z. Manalang - BS Information Technology Student">
+    <title>Josh Z. Manalang | Curriculum Vitae</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Animated Background -->
+    <div class="bg-animation">
+        <div class="bg-orb bg-orb-1"></div>
+        <div class="bg-orb bg-orb-2"></div>
+        <div class="bg-orb bg-orb-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>JZM<span class="logo-bracket">/&gt;</span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button id="menu-toggle" class="menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="hero-greeting animate-on-scroll">Hello, I'm</p>
+                <h1 class="hero-name animate-on-scroll">Josh Z. Manalang</h1>
+                <p class="hero-title animate-on-scroll">
+                    <span class="typing-text" id="typing-text"></span>
+                    <span class="cursor">|</span>
+                </p>
+                <p class="hero-student-id animate-on-scroll">BS Information Technology Student</p>
+                <div class="hero-cta animate-on-scroll">
+                    <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                    <a href="#projects" class="btn btn-outline">View Projects</a>
+                </div>
+                <div class="hero-socials animate-on-scroll">
+                    <a href="https://github.com/joshmanalang" target="_blank" class="social-link" aria-label="GitHub"><i
+                            class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com/in/joshmanalang" target="_blank" class="social-link"
+                        aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="mailto:joshmanalang123s@gmail.com" class="social-link" aria-label="Email"><i
+                            class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="hero-visual animate-on-scroll">
+                <div class="avatar-container">
+                    <div class="avatar-ring"></div>
+                    <div class="avatar-placeholder">
+                        <i class="fas fa-user"></i>
+                    </div>
+                </div>
+                <div class="floating-badge badge-1"><i class="fas fa-code"></i></div>
+                <div class="floating-badge badge-2"><i class="fas fa-cloud"></i></div>
+                <div class="floating-badge badge-3"><i class="fas fa-server"></i></div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="mouse-wheel"></div>
+            </div>
+            <p>Scroll Down</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">
+                <span class="title-number">01.</span> About Me
+            </h2>
+            <div class="about-content">
+                <div class="about-text animate-on-scroll">
+                    <p>I'm an enthusiastic and driven Information Technology student with a strong passion for cloud
+                        computing, web development, and systems administration. I enjoy building things that live on the
+                        internet and exploring how modern infrastructure powers the digital world.</p>
+                    <p>My journey in tech started with curiosity about how websites and servers work, which has evolved
+                        into hands-on experience deploying applications on AWS, building responsive front-end
+                        interfaces, and managing Linux-based environments.</p>
+                    <p>I thrive in collaborative environments, love solving complex technical challenges, and I'm always
+                        eager to learn new technologies and best practices in the IT industry.</p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="10">0</span><span class="stat-plus">+</span>
+                            <span class="stat-label">Projects Built</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="8">0</span><span class="stat-plus">+</span>
+                            <span class="stat-label">Technologies</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="3">0</span><span class="stat-plus">+</span>
+                            <span class="stat-label">Certifications</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-card animate-on-scroll">
+                    <div class="info-card">
+                        <h3><i class="fas fa-id-card"></i> Quick Info</h3>
+                        <ul class="info-list">
+                            <li><span class="info-label">Name:</span> <span>Josh Z. Manalang</span></li>
+                            <li><span class="info-label">Program:</span> <span>BS Information Technology</span></li>
+                            <li><span class="info-label">Year Level:</span> <span>4th Year</span></li>
+                            <li><span class="info-label">Location:</span> <span>Philippines</span></li>
+                            <li><span class="info-label">Interests:</span> <span>Cloud, Web Dev, Linux</span></li>
+                            <li><span class="info-label">Email:</span> <span>joshmanalang123s@gmail.com</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section education">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">
+                <span class="title-number">02.</span> Education
+            </h2>
+            <div class="timeline">
+                <div class="timeline-item animate-on-scroll">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-badge">2023 &ndash; Present</div>
+                        <h3>Bachelor of Science in Information Technology</h3>
+                        <p class="timeline-school"><i class="fas fa-university"></i> University</p>
+                        <p>Currently pursuing my BS IT degree with a focus on cloud computing, web technologies, and
+                            systems administration. Active member of the IT Society and participant in hackathons and
+                            tech conferences.</p>
+                        <div class="timeline-tags">
+                            <span class="tag">Cloud Computing</span>
+                            <span class="tag">Web Development</span>
+                            <span class="tag">Networking</span>
+                            <span class="tag">Database Management</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item animate-on-scroll">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-badge">2021 &ndash; 2023</div>
+                        <h3>Senior High School &mdash; ICT Strand</h3>
+                        <p class="timeline-school"><i class="fas fa-school"></i> Senior High School</p>
+                        <p>Completed the Information and Communications Technology (ICT) strand with honors. Gained
+                            foundational skills in programming, computer hardware servicing, and basic networking.</p>
+                        <div class="timeline-tags">
+                            <span class="tag">ICT</span>
+                            <span class="tag">Programming</span>
+                            <span class="tag">Hardware Servicing</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">
+                <span class="title-number">03.</span> Skills & Technologies
+            </h2>
+            <div class="skills-grid">
+                <div class="skill-category animate-on-scroll">
+                    <div class="skill-category-header">
+                        <div class="skill-icon"><i class="fas fa-code"></i></div>
+                        <h3>Programming</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">HTML / CSS</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">JavaScript</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="78"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Python</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="72"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">PHP</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="68"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category animate-on-scroll">
+                    <div class="skill-category-header">
+                        <div class="skill-icon"><i class="fas fa-cloud"></i></div>
+                        <h3>Cloud & DevOps</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">AWS (EC2, S3, IAM)</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="75"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Linux Administration</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Apache / Nginx</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="70"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Git & GitHub</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="85"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category animate-on-scroll">
+                    <div class="skill-category-header">
+                        <div class="skill-icon"><i class="fas fa-database"></i></div>
+                        <h3>Database & Tools</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">MySQL</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="75"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">VS Code / IDEs</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="92"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Figma</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="60"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Docker</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="55"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section experience">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">
+                <span class="title-number">04.</span> Experience
+            </h2>
+            <div class="experience-grid">
+                <div class="experience-card animate-on-scroll">
+                    <div class="exp-icon"><i class="fas fa-laptop-code"></i></div>
+                    <div class="exp-date">2025 &ndash; Present</div>
+                    <h3>Freelance Web Developer</h3>
+                    <p class="exp-company">Self-Employed</p>
+                    <ul class="exp-details">
+                        <li>Designed and developed responsive websites for local small businesses</li>
+                        <li>Implemented modern UI/UX using HTML, CSS, and JavaScript</li>
+                        <li>Managed hosting, domains, and deployment pipelines</li>
+                    </ul>
+                </div>
+                <div class="experience-card animate-on-scroll">
+                    <div class="exp-icon"><i class="fas fa-users"></i></div>
+                    <div class="exp-date">2024 &ndash; Present</div>
+                    <h3>IT Society Member</h3>
+                    <p class="exp-company">University IT Organization</p>
+                    <ul class="exp-details">
+                        <li>Organized tech workshops and coding bootcamps for peers</li>
+                        <li>Led community outreach programs promoting digital literacy</li>
+                        <li>Competed in inter-university hackathons</li>
+                    </ul>
+                </div>
+                <div class="experience-card animate-on-scroll">
+                    <div class="exp-icon"><i class="fas fa-certificate"></i></div>
+                    <div class="exp-date">2024</div>
+                    <h3>AWS Cloud Practitioner</h3>
+                    <p class="exp-company">Amazon Web Services Training</p>
+                    <ul class="exp-details">
+                        <li>Completed AWS Cloud Practitioner certification program</li>
+                        <li>Hands-on labs with EC2, S3, IAM, and VPC services</li>
+                        <li>Deployed and managed cloud-based applications</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">
+                <span class="title-number">05.</span> Projects
+            </h2>
+            <div class="projects-grid">
+                <div class="project-card animate-on-scroll">
+                    <div class="project-card-header">
+                        <div class="project-icon"><i class="fas fa-globe"></i></div>
+                        <div class="project-links">
+                            <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                            <a href="#" aria-label="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">EC2 Static Website Deployment</h3>
+                    <p class="project-desc">Deployed this CV website on an Amazon EC2 instance running Amazon Linux with
+                        Apache HTTP Server. Configured security groups for HTTP access and set up automated service
+                        startup.</p>
+                    <div class="project-tech">
+                        <span>AWS EC2</span>
+                        <span>Apache</span>
+                        <span>HTML/CSS</span>
+                        <span>Linux</span>
+                    </div>
+                </div>
+                <div class="project-card animate-on-scroll">
+                    <div class="project-card-header">
+                        <div class="project-icon"><i class="fas fa-shopping-cart"></i></div>
+                        <div class="project-links">
+                            <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">E-Commerce Web Application</h3>
+                    <p class="project-desc">Full-stack e-commerce platform with user authentication, product catalog,
+                        shopping cart, and checkout flow. Built with PHP, MySQL, and vanilla JavaScript.</p>
+                    <div class="project-tech">
+                        <span>PHP</span>
+                        <span>MySQL</span>
+                        <span>JavaScript</span>
+                        <span>Bootstrap</span>
+                    </div>
+                </div>
+                <div class="project-card animate-on-scroll">
+                    <div class="project-card-header">
+                        <div class="project-icon"><i class="fas fa-tasks"></i></div>
+                        <div class="project-links">
+                            <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Student Task Manager</h3>
+                    <p class="project-desc">A productivity app for students featuring CRUD operations, priority levels,
+                        due date tracking, and category-based filtering. Built with Python Flask and SQLite.</p>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>Flask</span>
+                        <span>SQLite</span>
+                        <span>REST API</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">
+                <span class="title-number">06.</span> Get In Touch
+            </h2>
+            <div class="contact-content animate-on-scroll">
+                <p class="contact-text">I'm always open to discussing new projects, internship opportunities, or
+                    collaborations. Whether you have a question or just want to say hi &mdash; feel free to reach out!
+                </p>
+                <div class="contact-cards">
+                    <div class="contact-card">
+                        <div class="contact-card-icon"><i class="fas fa-envelope"></i></div>
+                        <h3>Email</h3>
+                        <a href="mailto:joshmanalang123s@gmail.com">joshmanalang123s@gmail.com</a>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-card-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <h3>Location</h3>
+                        <p>Philippines</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-card-icon"><i class="fab fa-github"></i></div>
+                        <h3>GitHub</h3>
+                        <a href="https://github.com/joshmanalang" target="_blank">github.com/joshmanalang</a>
+                    </div>
+                </div>
+                <a href="mailto:joshmanalang123s@gmail.com" class="btn btn-primary btn-lg">
+                    <i class="fas fa-paper-plane"></i> Send a Message
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-text">
+                    <span class="footer-bracket">&lt;</span> Designed & Built by <strong>Josh Z. Manalang</strong> <span
+                        class="footer-bracket">/&gt;</span>
+                </p>
+                <p class="footer-sub">Deployed on AWS EC2 with Apache HTTP Server &bull; &copy; 2026</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
